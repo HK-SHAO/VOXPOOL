@@ -1,6 +1,6 @@
 # Third-party notices
 
-The shaders and documentation are GPL-3.0-only, except for the portions below, which keep their MIT terms. Each shader tab that contains MIT code carries the license text, so the notice travels with copies pasted into Shadertoy.
+The shaders and documentation use [GPL-3.0-only](LICENSE) with the exceptions listed below. Each shader tab containing MIT code includes the license text.
 
 | Work                                                                                                                    | Notice                                    | Shipped in                   |
 | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ---------------------------- |
@@ -31,10 +31,12 @@ SOFTWARE.
 
 ## Music and inspiration
 
-The soundtrack is the first pass of VOXPOOL’s music-box arrangement of Erik Satie’s _Gymnopédie No. 1_ (1888). Its MIDI was adapted from Evin Robertson’s public-domain [Mutopia Project score](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37), based on the Dover edition.
+The [soundtrack](music/README.md) uses the first 39 bars of VOXPOOL’s music-box arrangement of Erik Satie’s _Gymnopédie No. 1_ (1888). Its MIDI was adapted from Evin Robertson’s public-domain [Mutopia Project score](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37), based on the Dover edition.
 
 The scene’s look was inspired by [this Shadertoy work](https://www.shadertoy.com/view/wfyBRy).
 
 ## VOXPOOL artwork
 
-The nine map covers and the [poster](docs/images/voxpool-poster.webp) are by HK-SHAO, taken from the [VOXPOOL site](https://shao.fun/voxpool/) and licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The covers were resized and re-encoded as WebP. The README lead image is a 3840 × 2160 capture of the Poolrooms map from the VOXPOOL WebGPU renderer. The VOXPOOL wordmarks identify the original project.
+The [map previews](docs/images/maps/) by HK-SHAO are from the [VOXPOOL gallery](https://shao.fun/voxpool/#maps). These resized WebP images retain their [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. The wordmarks identify [VOXPOOL](https://voxpool.shao.fun/).
+
+The [Shadertoy stills](docs/rendering.md) and [social preview](docs/images/social-preview.jpg) were rendered from this repository’s GLSL in WebGL 2 on Apple M4 using ANGLE Metal.

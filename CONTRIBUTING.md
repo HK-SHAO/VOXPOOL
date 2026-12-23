@@ -1,28 +1,27 @@
 # Contributing
 
-Issues and pull requests are welcome. For a rendering, playback, or input bug, the [bug report form](https://github.com/HK-SHAO/PoolroomShadertoy/issues/new?template=bug_report.yml) asks for the details that make it reproducible: browser, GPU and graphics backend, viewport size, and roughly where the camera was.
+[Report a bug](https://github.com/HK-SHAO/VOXPOOL/issues/new?template=bug_report.yml) with the revision, browser, GPU, graphics backend, viewport size and camera position or tour time.
 
-## Validating a change
+## Validation
 
-The offline check needs [Node.js](https://nodejs.org/) and the [glslang](https://github.com/KhronosGroup/glslang) validator. It links every pass as GLSL ES 3.00, the same check CI runs:
+With [Node.js](https://nodejs.org/) and [glslang](https://github.com/KhronosGroup/glslang) installed, run the same checks as [CI](.github/workflows/validate.yml).
 
-```bash
-node tools/validate-shaders.mjs [path/to/glslang]
+```sh
+node tools/validate-shaders.mjs
+node tools/pack-sound.mjs --check
 ```
 
-A clean link says nothing about how a change looks or how fast it runs, so test visible changes in Shadertoy too:
+The validator links all five passes as GLSL ES 3.00. If glslang is outside your PATH, pass its executable path as the first argument.
 
-1. Import all tabs with the wiring from the [README](README.md) and reset playback.
-2. Let the tour leave the entrance, and look at the water from above and below.
-3. If you touched ray traversal or data packing, also try an odd-sized viewport and, if you can, ANGLE D3D11. Both have caught bugs that other setups missed.
-4. When comparing before and after, keep the camera position, time, viewport, and filter mode the same. Cold compile time and steady frame time are worth reporting separately.
-
-For soundtrack changes, follow [music/README.md](music/README.md), run `node tools/pack-sound.mjs --check`, and listen across the loop point.
+1. [Import the tabs](README.md#run-in-shadertoy) and reset playback. Check the loading fade, camera takeover and tour restart.
+2. Inspect the pool from above and below the waterline. Compare captures at the same camera position, time, resolution and filter mode.
+3. For ray traversal or packing changes, test an odd viewport size and both buffer filters. Include ANGLE D3D11 when available.
+4. For [music changes](music/README.md), regenerate the tables and listen across the loop point.
 
 ## Pull requests
 
-Keep each pull request to one change. Say what changed and how you tested it, including the browser and backend, and attach matched before-and-after captures for anything visible. Contributions are accepted under the [repository license](LICENSE), and any third-party code needs its notice added to [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Keep each pull request focused. Include test results and matched captures for visual changes. Report cold compile time separately from steady frame time. Contributions follow the [repository license](LICENSE). Add third-party notices to [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Releases
 
-Maintainers tag a release after CI passes and a fresh Shadertoy import works, moving the `Unreleased` entries in [CHANGELOG.md](CHANGELOG.md) under the new version.
+After CI passes and a fresh Shadertoy import works, move the [Unreleased entries](CHANGELOG.md#unreleased) under the new version and tag the release.

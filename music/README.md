@@ -1,6 +1,6 @@
 # Gymnopédie No. 1
 
-[Editable MIDI](gymnopedie-no1.mid) for Erik Satie’s 1888 composition. The loop uses the first 39 bars of VOXPOOL’s music-box arrangement, based on the [public-domain Mutopia edition](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37).
+[Editable MIDI](gymnopedie-no1.mid) for Erik Satie’s 1888 composition. See the [score credits](../THIRD_PARTY_NOTICES.md#music-and-inspiration).
 
 The 90-second loop carries the closing chord’s decay into the opening. Shadertoy’s 180-second playback window contains two passes. Reset playback to hear them again.
 
